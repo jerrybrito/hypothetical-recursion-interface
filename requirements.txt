@@ -1,0 +1,2 @@
+# Requires: paradoxical-stillness
+# (Not available on PyPI)
